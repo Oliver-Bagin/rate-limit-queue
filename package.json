@@ -1,0 +1,20 @@
+{
+  "name": "rate-limit-queue",
+  "version": "1.0.0",
+  "description": "Queue tasks and release them at a specified rate",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "ts-node-dev src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "ts-node-dev": "^2.0.0"
+  }
+}
