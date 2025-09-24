@@ -1,5 +1,5 @@
 {
-  "name": "rate-limit-queue",
+  "name": "light-rate-limit-queue",
   "version": "1.0.0",
   "description": "Queue tasks and release them at a specified rate",
   "main": "index.ts",
